@@ -1,3 +1,6 @@
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.pdb filter=lfs diff=lfs merge=lfs -text
+*.ucas filter=lfs diff=lfs merge=lfs -text
 SpaceShooter/Binaries/Win64/*.exe filter=lfs diff=lfs merge=lfs -text
 SpaceShooter/Binaries/Win64/*.pdb filter=lfs diff=lfs merge=lfs -text
 SpaceShooter/Content/Paks/*.ucas filter=lfs diff=lfs merge=lfs -text
